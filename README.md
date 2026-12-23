@@ -1,16 +1,36 @@
-## Hi there 👋
+# Howdy, I'm AzureRaven10
 
-<!--
-**AzureRaven10/AzureRaven10** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+CS student · Turning ideas into code
 
-Here are some ideas to get you started:
+> Hello there! I'm a QA engineer who enjoys sci-fi movies. Mostly C#. ✌️
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Random fact
+
+- ⚡ I once fixed a bug by deleting code.
+
+### These days
+
+- 🔨 Building a bot for personal use
+- 📚 Learning Perl and Perl
+- 📍 Around Valparaiso
+
+### A few things about me
+
+- 🔭 Currently building a tool that scratches my own itch
+- 🎯 Interested in open source and side projects
+- 💬 Ask me about automation
+
+### Curious about
+
+- open source
+- side projects
+
+### Spoken languages
+
+- Speaks Latvian & Czech
+
+### Toolbox
+
+- Java & Kotlin, Python & FastAPI, Perl, Julia, OCaml, HTML & CSS
+
+_Feel free to reach out if something here resonates._
